@@ -30,12 +30,44 @@ canvas.addEventListener('pointerdown',e=>{down=true;canvas.setPointerCapture(e.p
 canvas.addEventListener('pointermove',e=>{if(down)erase(e.clientX,e.clientY)});canvas.addEventListener('pointerup',()=>down=false);canvas.addEventListener('pointercancel',()=>down=false);btn.addEventListener('click',reveal);window.addEventListener('resize',initScratch);initScratch();
 
 function calendarUrl(title){
-  const start='20260919T000000';
-  const end='20260920T000000';
-  const location=encodeURIComponent('Green Palace, 100Ft Road, Barnala Bypass, Bathinda, Punjab 151001');
-  const details=encodeURIComponent('Yashica Weds Ravi — wedding celebration. Exact event time can be updated in the invitation.');
+  let start;
+  let end;
+
+  if(title.includes('Reception of Barat')){
+    // 19 September 2026 — 7:00 PM to 11:00 PM
+    start = '20260919T190000';
+    end   = '20260919T230000';
+  }else if(title.includes('Doli')){
+    // 20 September 2026 — 5:00 AM to 8:00 AM
+    start = '20260920T050000';
+    end   = '20260920T080000';
+  }else{
+    // Fallback
+    start = '20260919T190000';
+    end   = '20260919T230000';
+  }
+
+  const location = encodeURIComponent(
+    'Green Palace, 100Ft Road, Barnala Bypass, Bathinda, Punjab 151001'
+  );
+
+  const details = encodeURIComponent(
+    'Yashica Weds Ravi — wedding celebration.'
+  );
+
   return `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(title)}&dates=${start}/${end}&location=${location}&details=${details}`;
 }
+
+document.querySelectorAll('[data-calendar]').forEach(a =>
+  a.addEventListener('click', e => {
+    e.preventDefault();
+    window.open(
+      calendarUrl(a.dataset.title),
+      '_blank',
+      'noopener'
+    );
+  })
+);
 document.querySelectorAll('[data-calendar]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();window.open(calendarUrl(a.dataset.title),'_blank','noopener')}));
 
 
