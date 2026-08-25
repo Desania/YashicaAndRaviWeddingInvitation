@@ -144,7 +144,7 @@ h1,h2,h3,.section-title h2,.story-copy h3,.event-card h3,.cta-inner h2,.rsvp-mes
 .date-reveal .month{font-family:"Donalia",cursive;font-size:33px;line-height:1.2;color:var(--primary)}
 .date-reveal .year{margin-top:7px;font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:#987780}
 .scratch-card canvas{
-  position:absolute;
+    position:absolute;
   inset:0;
   width:100%;
   height:100%;
@@ -773,6 +773,10 @@ body.modal-open{overflow:hidden}
     display: flex;
     flex-direction: column;
     align-items: center;
+  }
+  .couple-item.couple-item.reverse
+  {
+    flex-direction: column-reverse;
   }
   .couple-item.reverse .portrait-round{order:2}
   .couple-text,.couple-text.align-right{text-align:center}
