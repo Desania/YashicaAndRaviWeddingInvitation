@@ -173,34 +173,25 @@ if (invitationCover) {
 }
 
 /* Floating music mute / unmute */
-/* Floating music stop / play */
 const musicToggle = document.getElementById("musicToggle");
-
 if (musicToggle) {
   musicToggle.addEventListener("click", function(){
     if (!ytReady || !ytPlayer) return;
-
     try{
       if (musicMuted) {
-        // Play again from the 6-second point
-        ytPlayer.seekTo(6, true);
         ytPlayer.unMute();
         ytPlayer.setVolume(38);
         ytPlayer.playVideo();
         musicMuted = false;
       } else {
-        // Completely stop the song
-        ytPlayer.stopVideo();
+        ytPlayer.mute();
         musicMuted = true;
       }
-
       updateMusicButton();
     }catch(e){}
   });
 }
-
 updateMusicButton();
-
 
 /* Designer contact popup */
 const designerModal = document.getElementById("designerModal");
