@@ -264,7 +264,7 @@ h1,h2,h3,.section-title h2,.story-copy h3,.event-card h3,.cta-inner h2,.rsvp-mes
 .story-image{max-width:470px;position:relative}
 .story-image img{width:100%;max-height:290px;object-fit:cover}
 .story-copy{max-width:500px;padding:12px 4px}
-.story-copy h3{font-size:43px;line-height:1.12;margin-bottom:9px}
+.story-copy h3{font-size:39px;line-height:1.12;margin-bottom:9px}
 .story-copy .date{
   font-size:14px;letter-spacing:.14em;
   color:var(--primary);
@@ -328,7 +328,7 @@ color: var(--primary);
   background:#fff;
   box-shadow:0 12px 32px rgba(67,38,51,.06)}
 .rsvp-paper .section-title{margin-bottom:30px}
-.rsvp-paper .section-title h2{font-size:45px}
+.rsvp-paper .section-title h2{font-size:45px;color: var(--primary);}
 .rsvp-message{max-width:390px;
 text-align: center;}
 .rsvp-message .script{font-size:31px;line-height:1.2;color:var(--ink);
