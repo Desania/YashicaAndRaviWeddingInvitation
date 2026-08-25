@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Yashica & Ravi wedding invitation">
+  <title>Yashica & Ravi | Wedding Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.cdnfonts.com/css/donalia" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="invitation-locked">
+  <!-- Opening invitation cover -->
+  <div class="invitation-cover" id="invitationCover" role="dialog" aria-label="Open wedding invitation">
+    <div class="cover-petals" aria-hidden="true">
+      <span>✿</span><span>✿</span><span>❀</span><span>✿</span><span>❀</span><span>✿</span><span>❀</span><span>✿</span>
+      <span>🍃</span><span>🍃</span><span>✿</span><span>❀</span>
+    </div>
+    <div class="cover-content">
+      <p class="cover-kicker">Together with their families</p>
+      <div class="cover-envelope" id="coverEnvelope">
+        <img src="assets/envelop-sr7wwrnc.png" alt="Wedding invitation envelope">
+        <span class="cover-seal-logo"><img src="assets/YRLOGO.png" alt="Yashica & Ravi monogram"></span>
+      </div>
+      <h1>You are Invited</h1>
+      <p class="cover-date">19 September 2026</p>
+      <button class="open-invitation-btn" id="openInvitation" type="button">
+        <span>Open Invitation</span>
+        <span class="open-arrow">♡</span>
+      </button>
+      <p class="cover-hint">Tap to open</p>
+    </div>
+  </div>
+
+  <!-- Background music: YouTube Kudmayi (Film Version), kept invisible. -->
+  <div id="youtube-bg-music" class="youtube-bg-music" aria-hidden="true">
+    <div id="youtube-player"></div>
+  </div>
+
+
+  <!-- HERO: tuned to the Mylove static-hero composition -->
+  <section class="static-hero" id="home">
+    <div class="hero-banner"></div>
+    <div class="hero-envelope" aria-hidden="true">
+      <div class="env flap"></div>
+      <div class="env front"></div>
+      <div class="heart-seal">♥</div>
+    </div>
+
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <div class="hero-dove">♡<img src="./assets/shape (1).svg" alt=""></div>
+        <p class="mini-script">Together with their families</p>
+        <h1>Yashica <span>&amp;</span> Ravi</h1>
+        <p class="hero-date-line">When We Are Getting Married?</p>
+
+        <div class="wedding-date">
+          <div class="scratch-label">Scratch to reveal our date</div>
+          <div class="scratch-card" id="scratchCard">
+            <div class="date-reveal">
+              <span class="day">19</span>
+              <span class="month">September</span>
+              <span class="year">2026</span>
+            </div>
+            <canvas id="scratchCanvas"></canvas>
+          </div>
+          <button id="revealDateBtn" class="date-link" type="button">Reveal date</button>
+        </div>
+
+        <div class="clock-grids">
+          <div class="clock-box clock-box-1"><strong id="days">00</strong><span>Days</span></div>
+          <div class="clock-box clock-box-2"><strong id="hours">00</strong><span>Hours</span></div>
+          <div class="clock-box clock-box-3"><strong id="minutes">00</strong><span>Mins</span></div>
+          <div class="clock-box clock-box-4"><strong id="seconds">00</strong><span>Secs</span></div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-photo-wrap">
+          <div class="hero-photo-border">
+            <img src="assets/hero-section-banner.png" class="hero-banner-art" alt="">
+            <div class="hero-photo-inner">
+              <img src="assets/parallax.png" alt="Yashica and Ravi">
+            </div>
+          </div>
+          <!-- <img src="assets/flower1.png" class="hero-flower hero-flower-one" alt=""> -->
+          <!-- <img src="assets/flower2.png" class="hero-flower hero-flower-two" alt=""> -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COUPLE -->
+  <section class="couple-section section-pad" id="couple">
+    <img src="assets/shape-1.png" class="couple-flower couple-flower-left" alt="">
+    <img src="assets/shape-2.png" class="couple-flower couple-flower-right" alt="">
+    <div class="container narrow couple-content">
+      <div class="section-title">
+        <div class="title-icon">♡</div>
+        <h2>The Couple</h2>
+      </div>
+
+      <div class="couple-item">
+        <div class="portrait portrait-round"><img src="assets/yashica.jpg" alt="Yashica"></div>
+        <div class="couple-text">
+          <h3>Yashica</h3>
+          <p>Beautiful from the heart, graceful in every little thing, she brings warmth, joy and kindness wherever she goes. Her beautiful smile, caring nature and loving heart make every moment around her feel truly special. Now she is ready to begin a beautiful new chapter with the one she loves.</p>
+          <div class="pink-line"></div>
+          <div class="social-dots" aria-label="Social links">
+            <span>f</span><span>♥</span><span>◎</span><span>p</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="couple-item reverse">
+        <div class="couple-text align-right">
+          <h3>Ravi</h3>
+          <p>Warm, caring and full of quiet joy, Ravi has always believed that the simplest moments are the ones worth remembering. With a kind heart, a gentle smile and endless love, he found the person who makes every day brighter. Together, they are ready to begin their forever.</p>
+          <div class="pink-line"></div>
+          <div class="social-dots" aria-label="Social links">
+            <span>f</span><span>♥</span><span>◎</span><span>p</span>
+          </div>
+        </div>
+        <div class="portrait portrait-round"><img src="assets/ravi.jpg" alt="Ravi"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PARALLAX -->
+  <section class="wpo-video-section parallax-section">
+    <div class="parallax-overlay">
+      <div class="small-dove">♡</div>
+      <h2>Yashica <span>Weds</span> Ravi</h2>
+      <p>19 September 2026</p>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section class="story-section section-pad" id="story">
+    <img src="assets/shape1.png" class="story-side story-left" alt="">
+    <img src="assets/shape2.png" class="story-side story-right" alt="">
+    <div class="container">
+      <div class="section-title">
+        <div class="title-icon">♡</div>
+        <h2>Our Sweet Story</h2>
+      </div>
+
+      <div class="story-timeline">
+        <div class="timeline-center"></div>
+
+        <article class="story-item">
+          <div class="story-image"><img src="assets/story part 1.png" alt="Yashica and Ravi thinking about each other"></div>
+          <div class="story-copy">
+            <h3>First, a little thought</h3>
+            <span class="date">The Beginning</span>
+            <div class="line-shape"></div>
+            <p>Two people, two little thoughts — and slowly, they began finding their way into each other’s hearts.</p>
+          </div>
+        </article>
+
+        <article class="story-item reverse">
+          <div class="story-copy right-text">
+            <h3>He Proposed, She Said Yes</h3>
+            <span class="date">A Forever Yes</span>
+            <div class="line-shape"></div>
+            <p>One beautiful question changed everything — and one unforgettable yes made the future feel real.</p>
+          </div>
+          <div class="story-image"><img src="assets/story part 2.png" alt="Ravi proposing to Yashica"></div>
+        </article>
+
+        <article class="story-item">
+          <div class="story-image"><img src="assets/rokafied.png" alt="Roka ceremony"></div>
+          <div class="story-copy">
+            <h3>Rokafied</h3>
+            <span class="date">Together As Families</span>
+            <div class="line-shape"></div>
+            <p>With blessings, laughter and happy hearts, both families came together and made their promise official.</p>
+          </div>
+        </article>
+
+        <article class="story-item reverse">
+          <div class="story-copy right-text">
+            <h3>The Wedding Is Coming Soon</h3>
+            <span class="date">19 September 2026</span>
+            <div class="line-shape"></div>
+            <p>The next chapter is almost here. On 19 September, their forever officially begins.</p>
+          </div>
+          <div class="story-image"><img src="assets/couple-wedding.png" alt="Yashica and Ravi before their wedding"></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="wpo-cta-section">
+    <div class="cta-inner">
+      <div class="title-icon white">♡</div>
+      <h2>Let’s Celebrate Your Love</h2>
+      <a class="theme-btn" href="#events">Join With Us</a>
+    </div>
+  </section>
+
+  <!-- WITH LOVE THE FAMILIES -->
+  <section class="families-section section-pad" id="families">
+    <img src="assets/shape-1.png" class="section-shape left-shape light-side" alt="">
+    <img src="assets/shape-2.png" class="section-shape right-shape light-side" alt="">
+    <div class="container narrow">
+      <div class="section-title">
+        <div class="title-icon">♡</div>
+        <h2>With Love</h2>
+        <p>The Families</p>
+      </div>
+      <div class="family-grid">
+        <div class="family-card">
+          <div class="family-flower">❀</div>
+          <h3>Yashica’s Family</h3>
+           <p>Parents of Yashica D/o</p>
+           <p class="family-parents-line"> Smt. Kamlesh <br> Sh. Sunil Jindal</p>
+          <p>With love, blessings and the happiest wishes for Yashica &amp; Ravi as they begin their forever together.</p>
+        </div>
+        <div class="family-card">
+          <div class="family-flower">❀</div>
+        
+          <h3>Ravi’s Family</h3>
+          <p>Parents of Ravi S/o</p>
+       <p class="family-parents-line"> Smt. Asha Rani<br> Sh. Pawan Garg</p>
+          <p>With warm hearts and happy smiles, we welcome this beautiful new chapter into our family.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SIMPLE RSVP -->
+  <section class="wpo-contact-section section-pad" id="rsvp">
+    <img src="assets/shape1.png" class="rsvp-line-art rsvp-line-left" alt="">
+    <img src="assets/shape2.png" class="rsvp-line-art rsvp-line-right" alt="">
+    <div class="container">
+      <div class="rsvp-mylove">
+        <img src="assets/flower1.png" class="rsvp-flower rsvp-flower-top" alt="">
+        <img src="assets/flower2.png" class="rsvp-flower rsvp-flower-bottom" alt="">
+
+        <div class="rsvp-paper">
+          <div class="section-title">
+            <div class="title-icon">♡</div>
+            <h2>Are You Attending?</h2>
+          </div>
+          <div class="rsvp-message">
+            <div class="script">Warm wishes mean the world to us</div>
+            <p>Your presence, blessings and kind words will make our celebration even more special.</p>
+            <a class="theme-btn" href="#events">See Wedding Details</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    
+  </section>
+
+  <!-- EVENTS -->
+  <section class="events-section" id="events">
+    <div class="events-heading">
+      <div class="section-title">
+        <div class="title-icon">♡</div>
+        <h2>When &amp; Where</h2>
+      </div>
+    </div>
+
+    <div class="container events-content">
+      <div class="events-grid">
+        <article class="event-card">
+          <div class="event-flower">❀</div>
+          <h3>Reception of Barat</h3>
+          <ul>
+            <li><strong>19 September 2026</strong></li>
+            <li>Time — update from wedding card</li>
+            <li>Green Palace, 100Ft Road,<br>Barnala Bypass, Bathinda, Punjab 151001</li>
+          </ul>
+          <div class="event-actions">
+            <a class="theme-btn small" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Green+Palace%2C+100Ft+Road%2C+Barnala+Bypass%2C+Bathinda%2C+Punjab+151001">Get Directions</a>
+            <a class="theme-btn outline small" href="#" data-calendar data-title="Yashica Weds Ravi — Reception of Barat">Add to Calendar</a>
+          </div>
+        </article>
+
+        <article class="event-card">
+          <div class="event-flower">✿</div>
+          <h3>Doli</h3>
+          <ul>
+            <li><strong>19 September 2026</strong></li>
+            <li>Time — update from wedding card</li>
+            <li>Green Palace, 100Ft Road,<br>Barnala Bypass, Bathinda, Punjab 151001</li>
+          </ul>
+          <div class="event-actions">
+            <a class="theme-btn small" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Green+Palace%2C+100Ft+Road%2C+Barnala+Bypass%2C+Bathinda%2C+Punjab+151001">Get Directions</a>
+            <a class="theme-btn outline small" href="#" data-calendar data-title="Yashica Weds Ravi — Doli">Add to Calendar</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="map-box">
+        <div class="map-caption"><span>Green Palace</span><small>100Ft Road, Barnala Bypass, Bathinda, Punjab 151001</small></div>
+        <iframe title="Green Palace Bathinda" src="https://www.google.com/maps?q=Green%20Palace%2C%20100Ft%20Road%2C%20Barnala%20Bypass%2C%20Bathinda%2C%20Punjab%20151001&output=embed" loading="lazy"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <footer class="wpo-site-footer">
+    <div class="footer-inner">
+      <div class="footer-heart">♡</div>
+      <h2>Yashica &amp; Ravi</h2>
+      <p>19 September 2026</p>
+      <div class="footer-line"></div>
+      <small>Made with love for our forever #YashicaRavi | Designed &amp; Developed by <button class="desania-link" id="desaniaLink" type="button">Desania Garg</button></small>
+    </div>
+  </footer>
+
+  <!-- Floating music control -->
+  <button class="music-toggle" id="musicToggle" type="button" aria-label="Mute background music" aria-pressed="false">
+    <span class="music-icon" aria-hidden="true">♫</span>
+    <span class="music-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+  </button>
+
+  <!-- Designer contact popup -->
+  <div class="designer-modal" id="designerModal" role="dialog" aria-modal="true" aria-labelledby="designerTitle" hidden>
+    <div class="designer-backdrop" data-close-designer></div>
+    <div class="designer-card">
+      <button class="designer-close" id="designerClose" type="button" aria-label="Close">×</button>
+      <div class="designer-icon">♡</div>
+      <p class="designer-kicker">Wedding Website Specialist</p>
+      <h2 id="designerTitle">Desania Garg</h2>
+      <div class="designer-divider"></div>
+      <p class="designer-copy">Want a beautiful, personalised wedding website for your special day?</p>
+      <p class="designer-role">Marketing &amp; Wedding Website Development</p>
+      <div class="designer-contact">
+        <a href="tel:+917973406533"><span>☎</span> 7973406533</a>
+        <a href="mailto:gargdesania@gmail.com"><span>✉</span> gargdesania@gmail.com</a>
+      </div>
+      <p class="designer-location">Web Developer · Bathinda, Punjab</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
